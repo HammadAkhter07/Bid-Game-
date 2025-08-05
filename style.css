@@ -1,0 +1,73 @@
+/* Chrome, Safari, Edge, Opera */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+
+
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: monospace;
+      font-size: 10px;
+}
+#inpAmount, #inpNumber {
+      width: 30%;
+      padding: 10px;
+      margin: 15px 0;
+      border: 2px solid #000000;
+      border-radius: 6px;
+      font-size: 1.6rem;
+    }
+
+    button {
+      background: #007bff;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 6px;
+      font-size: 1.6rem;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    button:hover {
+      background: rgb(133, 10, 10);
+      color: white;
+    }
+
+     #para {
+      margin-top: 20px;
+      font-size: 2rem;
+      font-weight: bold;
+    }
+h1 , #head {
+  font-size: 3.8rem;
+  font-weight: bolder;
+  
+}
+#head {
+  margin-bottom: 30px;
+}
+span {
+  font-size: 3rem;
+  margin-right: 10px;
+  font-weight: bold;
+}
+div {
+  
+  text-align: center;  
+  justify-content: center;
+}
+
+@media(max-width : 500px){
+  h1 , #head , span {
+    font-size: 2.5rem;
+    font-weight: 800; 
+  }
+  #inpNumber , #inpAmount {
+    width: 80%;
+  }
+}
